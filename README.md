@@ -5,7 +5,7 @@
 <h1 align="center">Next SF-Box</h1>
 
 <p align="center">
-  A bare metal Super Nintendo emulator for the Raspberry Pi.<br>
+  A bare metal Super Nintendo OS emulator for the Raspberry Pi.<br>
   No Linux underneath: the Pi boots straight into your games.
 </p>
 
@@ -61,8 +61,7 @@ emulator at the wrong moment. Each job has its own place:
 | ![Game settings](docs/menu-game.jpg) | ![Button setup](docs/menu-buttons.jpg) |
 | Per-game settings | Button setup |
 
-*The games in these screenshots are fictional, made up for this page. The
-screenshots come from the PC test bench, which runs the same interface code.*
+*The games in these screenshots are fictional, made up for this page.*
 
 ## Building
 
