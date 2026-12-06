@@ -1,0 +1,25 @@
+ Raspberry Pi 1, 2 et 3 en 32 bits (AArch32), d'après circle/boot/config32.txt
+# https://www.raspberrypi.com/documentation/computers/config_txt.html
+
+arm_64bit=0
+enable_uart=1
+initial_turbo=60
+disable_splash=1
+hdmi_drive=2
+
+# Mémoire du GPU (vc4) : surface EGL plein écran en 1080p, tampons et texture
+gpu_mem=128
+
+# Une image par processeur : le firmware prend celle du modèle sur lequel
+# il démarre (il ne charge pas kernel8-32.img tout seul : il faut la nommer)
+[pi1]
+kernel=kernel.img
+[pi0]
+kernel=kernel.img
+[pi2]
+kernel=kernel7.img
+[pi3]
+kernel=kernel8-32.img
+[pi02]
+kernel=kernel8-32.img
+[all]

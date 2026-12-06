@@ -1,0 +1,7 @@
+[submodule "circle-stdlib"]
+	path = circle-stdlib
+	url = https://github.com/smuehlst/circle-stdlib.git
+[submodule "snes9x"]
+	path = snes9x
+	url = https://github.com/snes9xgit/snes9x.git
+	ignore = dirty

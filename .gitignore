@@ -1,0 +1,19 @@
+# Fichiers produits par la compilation, seulement dans src/
+# (pas de règle globale *.elf / *.img : boot/start.elf doit rester suivi)
+/src/*.o
+/src/*.d
+/src/*.elf
+/src/*.img
+/src/*.map
+/src/*.lst
+
+# circle-stdlib compilée et objets, un dossier par modèle (setup.sh)
+/build/
+
+# Dossier prêt pour la carte SD (setup.sh ; ajoute ici le nom donné à -o
+# si tu en utilises un autre)
+/NextSFBox/
+/NextSFBox-emuBoot/
+
+# Journaux
+*.log

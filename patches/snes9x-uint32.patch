@@ -1,0 +1,38 @@
+diff --git a/libretro/libretro.cpp b/libretro/libretro.cpp
+index a8ffcb1..d9d52f2 100644
+--- a/libretro/libretro.cpp
++++ b/libretro/libretro.cpp
+@@ -2103,17 +2103,17 @@ std::string S9xGetDirectory(s9x_getdirtype type)
+ }
+ void S9xInitInputDevices() {}
+ void S9xHandlePortCommand(s9xcommand_t, short, short) {}
+-bool S9xPollButton(unsigned int, bool*) { return false; }
++bool S9xPollButton(uint32, bool*) { return false; }
+ void S9xToggleSoundChannel(int) {}
+ std::string S9xGetFilenameInc(std::string in, s9x_getdirtype) { return ""; }
+ const char* S9xBasename(const char* in) { return in; }
+ bool8 S9xInitUpdate() { return TRUE; }
+ void S9xExtraUsage() {}
+ bool8 S9xOpenSoundDevice() { return TRUE; }
+-bool S9xPollAxis(unsigned int, short*) { return FALSE; }
++bool S9xPollAxis(uint32, int16*) { return FALSE; }
+ void S9xParseArg(char**, int&, int) {}
+ void S9xExit() {}
+-bool S9xPollPointer(unsigned int, short*, short*) { return false; }
++bool S9xPollPointer(uint32, int16*, int16*) { return false; }
+ 
+ void S9xMessage(int type, int, const char* s)
+ {
+diff --git a/memmap.cpp b/memmap.cpp
+index 407f436..cfd5442 100644
+--- a/memmap.cpp
++++ b/memmap.cpp
+@@ -3560,7 +3560,7 @@ std::string CMemory::SafeString(std::string s, bool allow_jis /*=false*/)
+ // BPS % UPS % IPS
+ 
+ // number decoding used for both BPS and UPS
+-static uint32 XPSdecode (const uint8 *data, unsigned &addr, unsigned size)
++static uint32 XPSdecode (const uint8 *data, uint32 &addr, unsigned size)
+ {
+ 	uint32 offset = 0, shift = 1;
+ 	while(addr < size) {
