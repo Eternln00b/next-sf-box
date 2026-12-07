@@ -12,7 +12,7 @@
 ---
 
 Next SF-Box runs [Snes9x 1.63](https://github.com/snes9xgit/snes9x) directly
-on the hardware, through its **libretro** interface, with
+on the hardware, with
 [Circle](https://github.com/rsta2/circle) and
 [circle-stdlib](https://github.com/smuehlst/circle-stdlib). It shares its
 base with Advice OS: video through the GPU, sound on its own CPU core, and a
